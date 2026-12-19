@@ -1,0 +1,6 @@
+{
+  "name": "EXPERT DIGITAL – SaaS Management",
+  "description": "Plateforme SaaS de gestion complète pour l'agence digitale EXPERT DIGITAL : tableau de bord analytique, personnel, CRM clients, packs de services, projets, paiements, rapports et paramètres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
